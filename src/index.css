@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+  --bg: #0e1015;
+  --surface: #151822;
+  --surface-raised: #1b1f2b;
+  --border: #262b38;
+  --border-strong: #343b4b;
+
+  --text: #e7e8ec;
+  --text-muted: #8b93a3;
+  --text-faint: #5c6273;
+
+  --accent: #4c8dff;
+  --accent-hover: #6ba0ff;
+
+  --color-pending: #f2b84b;
+  --color-pending-bg: rgba(242, 184, 75, 0.12);
+  --color-pending-border: rgba(242, 184, 75, 0.35);
+
+  --color-active: #4c8dff;
+  --color-active-bg: rgba(76, 141, 255, 0.12);
+  --color-active-border: rgba(76, 141, 255, 0.35);
+
+  --color-success: #34d399;
+  --color-success-bg: rgba(52, 211, 153, 0.12);
+  --color-success-border: rgba(52, 211, 153, 0.35);
+
+  --color-error: #ff6b6b;
+  --color-error-bg: rgba(255, 107, 107, 0.12);
+  --color-error-border: rgba(255, 107, 107, 0.35);
+
+  --color-muted: #8b93a3;
+  --color-muted-bg: rgba(139, 147, 163, 0.12);
+  --color-muted-border: rgba(139, 147, 163, 0.3);
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--accent);
+  color: #05070c;
+}
